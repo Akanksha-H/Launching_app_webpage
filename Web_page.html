@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coming soon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>Coming Soon Website</header>
+    <div class="text">
+        <p>
+            Our webste will be avilabe soon.
+        </p>
+    </div>
+
+    <p id="timer"></p>
+    <script>
+        var futureTime = new Date("Apr 25, 2026 22:29:00").getTime();
+        
+
+        var countDown = setInterval(function(){
+            var curruntTime = new Date().getTime();
+            var interval = futureTime - curruntTime;
+
+            var days = Math.floor(interval/ (1000 * 60 * 60 * 24));
+            var hours = Math.floor((interval % (1000 * 60  * 60 * 24))/(1000 * 60 * 60));
+            var minuts = Math.floor((interval % (1000 * 60 * 60)) / (1000 * 60));
+            var seconds = Math.floor((interval % (1000 * 60) / 1000));
+
+            document.getElementById("timer").innerHTML = days + "   " + hours + "    " + minuts + "    " + seconds;
+
+            if(interval < 0){
+                clearInterval(countDown);
+                document.getElementById("timer").innerHTML = "Launched!!!";
+            }
+        }, 1000);
+    </script>
+
+    <div class="countDown">
+        <p>Days</p>
+        <p>Hours</p>
+        <p>Minuts</p>
+        <p>Seconds</p>
+    </div>
+
+    <div class="text">
+
+        <p>
+           Subscribe for latest updates!!
+        </p>
+
+        <input id="email" type="email" placeholder="Enter your email">
+        
+        <button id="notify" type="submit">Notify me</button>
+    </div>
+
+    
+</body>
+</html>

@@ -1,0 +1,54 @@
+body{
+     background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                      url('https://images.pexels.com/photos/11604716/pexels-photo-11604716.jpeg');
+    background-size: cover;       
+    background-position: center;  
+    height: 400px;     
+}
+
+header{
+    color: aliceblue;
+    font-size: 100px;
+    padding: 20px;
+    text-align: center;
+}
+
+.text{
+    color: aliceblue;
+    font-size: 25px;
+    padding: 20px;
+    text-align: center;
+    
+}
+
+.text input{
+    box-sizing: content-box;
+    line-height: 23px;
+    width: 300px;
+}
+
+.text button{
+    line-height: 23px;
+}
+
+#timer{  
+    
+    color: aliceblue;
+    font-size: 100px;
+    
+    text-align: center;
+    margin: 0;
+}
+
+.countDown{
+    color: aliceblue;
+    font-size: 30px;
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    font-weight: bolder;
+    
+}
+
